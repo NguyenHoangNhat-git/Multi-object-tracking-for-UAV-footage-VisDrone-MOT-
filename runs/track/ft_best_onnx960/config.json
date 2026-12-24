@@ -1,0 +1,22 @@
+{
+ "name": "ft_best_onnx960",
+ "model": "runs/detect/train/weights/best.onnx",
+ "coco": "False",
+ "split": "val",
+ "src": "data",
+ "tracker": "botsort",
+ "tracker_yaml": "None",
+ "gmc": "sparseOptFlow",
+ "reid": "False",
+ "high_thresh": "0.1",
+ "low_thresh": "0.05",
+ "new_thresh": "0.1",
+ "buffer": "None",
+ "imgsz": "960",
+ "conf": "0.05",
+ "device": "None",
+ "max_seqs": "None",
+ "ultralytics": "8.4.137",
+ "tracker_yaml_used": "runs/track/ft_best_onnx960/tracker.yaml",
+ "fps_end_to_end": 19.62
+}

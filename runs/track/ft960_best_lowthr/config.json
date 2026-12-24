@@ -1,0 +1,22 @@
+{
+ "name": "ft960_best_lowthr",
+ "model": "runs/detect/ft960/weights/best.pt",
+ "coco": "False",
+ "split": "val",
+ "src": "data",
+ "tracker": "botsort",
+ "tracker_yaml": "None",
+ "gmc": "sparseOptFlow",
+ "reid": "False",
+ "high_thresh": "0.1",
+ "low_thresh": "0.05",
+ "new_thresh": "0.1",
+ "buffer": "None",
+ "imgsz": "640",
+ "conf": "0.05",
+ "device": "None",
+ "max_seqs": "None",
+ "ultralytics": "8.4.137",
+ "tracker_yaml_used": "runs/track/ft960_best_lowthr/tracker.yaml",
+ "fps_end_to_end": 21.8
+}

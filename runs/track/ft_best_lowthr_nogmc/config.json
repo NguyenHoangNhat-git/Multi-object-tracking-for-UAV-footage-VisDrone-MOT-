@@ -1,0 +1,22 @@
+{
+ "name": "ft_best_lowthr_nogmc",
+ "model": "runs/detect/train/weights/best.pt",
+ "coco": "False",
+ "split": "val",
+ "src": "data",
+ "tracker": "botsort",
+ "tracker_yaml": "None",
+ "gmc": "none",
+ "reid": "False",
+ "high_thresh": "0.1",
+ "low_thresh": "0.05",
+ "new_thresh": "0.1",
+ "buffer": "None",
+ "imgsz": "640",
+ "conf": "0.05",
+ "device": "None",
+ "max_seqs": "None",
+ "ultralytics": "8.4.137",
+ "tracker_yaml_used": "runs/track/ft_best_lowthr_nogmc/tracker.yaml",
+ "fps_end_to_end": 20.56
+}

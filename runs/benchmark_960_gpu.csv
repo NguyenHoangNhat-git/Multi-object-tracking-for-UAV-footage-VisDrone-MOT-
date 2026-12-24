@@ -1,0 +1,3 @@
+model,size_MB,imgsz,device,ms_per_frame,FPS,preprocess_ms,inference_ms,postprocess_ms
+best.pt,5.4,960,0,5.4,183.9,1.7,3.4,0.2
+best.onnx,10.0,960,0,7.2,137.9,1.8,5.0,0.3
